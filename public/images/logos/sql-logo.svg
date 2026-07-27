@@ -1,0 +1,7 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="48" fill="#0F172A"/>
+  <ellipse cx="128" cy="72" rx="74" ry="22" fill="#38BDF8"/>
+  <path d="M54 72V162C54 174.15 87.134 184 128 184C168.866 184 202 174.15 202 162V72" stroke="#38BDF8" stroke-width="16" stroke-linecap="round"/>
+  <ellipse cx="128" cy="162" rx="74" ry="22" fill="#1E293B" stroke="#38BDF8" stroke-width="10"/>
+  <text x="128" y="144" text-anchor="middle" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">SQL</text>
+</svg>
