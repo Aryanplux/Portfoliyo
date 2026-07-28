@@ -11,10 +11,6 @@ const navLinks = [
     name: "Skills",
     link: "#skills",
   },
-  {
-    name: "Testimonials",
-    link: "#testimonials",
-  },
 ];
 
 const words = [
@@ -247,24 +243,24 @@ const testimonials = [
 ];
 
 const socialImgs = [
+  // {
+  //   name: "insta",
+  //   url: "https://www.instagram.com/",
+  //   imgPath: "/images/insta.png",
+  // },
   {
-    name: "insta",
-    url: "https://www.instagram.com/",
-    imgPath: "/images/insta.png",
+    name: "leetcode",
+    url: "https://leetcode.com/u/4ziOn2CW0w/",
+    imgPath: "/images/leetcode.png",
   },
   {
-    name: "fb",
-    url: "https://www.facebook.com/",
-    imgPath: "/images/fb.png",
-  },
-  {
-    name: "x",
-    url: "https://www.x.com/",
-    imgPath: "/images/x.png",
+    name: "github",
+    url: "https://github.com/Aryanplux",
+    imgPath: "/images/github.png",
   },
   {
     name: "linkedin",
-    url: "https://www.linkedin.com/",
+    url: "https://www.linkedin.com/in/aryan-dhiman-a8974628b/",
     imgPath: "/images/linkedin.png",
   },
 ];
